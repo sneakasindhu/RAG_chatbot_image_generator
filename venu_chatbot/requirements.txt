@@ -1,0 +1,11 @@
+flask
+torch
+transformers
+sentence-transformers
+rank-bm25
+numpy
+groq
+ddgs
+yfinance
+requests
+python-dotenv

@@ -1,0 +1,25 @@
+NAME
+Venu
+
+CONTACT
+Email: your-email@example.com
+Location: Coimbatore, Tamil Nadu, India
+
+SUMMARY
+Write a short professional summary here.
+
+EDUCATION
+Degree, College, Year, CGPA
+
+SKILLS
+Python, Flask, NLP, LLMs, RAG, SQL
+
+PROJECTS
+Job Recommendation System - NLP + LLM based, HR login and user login, built with Flask.
+Weather Travel Assistant - Python console agent using Open-Meteo, Groq and Gmail SMTP.
+
+EXPERIENCE / INTERNSHIPS
+Add details here.
+
+CERTIFICATIONS
+Add details here.
